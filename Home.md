@@ -61,5 +61,5 @@ Make sure to review the Rules before the beginning of the event.
 
 For information about the main Swiss Legal Tech Conference make sure to check out the main site [swisslegal.tech](swisslegal.tech)
 
-***
+
 Don't forget: the winner team, who make it all the way through the hackathon will get the possibility to present projects at the conference as well. So keep on hacking!
