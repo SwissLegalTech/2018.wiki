@@ -7,14 +7,16 @@ The most important task before you start hacking is to make sure that you are co
 
 # Hackathon Location
 
-Hackathon Location
-
 Zurich Youth Hostel, 
+
 Mutschellenstrasse 114, 
+
 8038 Zürich
 
 Tel: +41 43 399 78 00
+
 Fax: +41 43 399 78 01
+
 zuerich@youthhostel.ch
 [Youth Hostel](www.youthhostel.ch/zuerich)
 
