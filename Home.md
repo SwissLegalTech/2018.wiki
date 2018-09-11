@@ -29,10 +29,10 @@ Once you've decided on a team you can officially set the membership by forming a
 
 # Create a Repository for your Team´s code:
 
-1.Create a repository under the Swiss Legal Tech Organization and  initialize it with an open source license.
-2.Assign your repository to your team.
-3.Authorize your team members as maintainers for the repo.
-4.Here is how you do it: Create GitHub Repository & add it to your team
+* Create a repository under the Swiss Legal Tech Organization and  initialize it with an open source license.
+* Assign your repository to your team.
+* Authorize your team members as maintainers for the repo.
+* Here is how you do it: Create GitHub Repository & add it to your team
 
 # Put your project under git control locally & remotely
 
