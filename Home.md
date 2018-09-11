@@ -15,6 +15,7 @@ Tel: +41 43 399 78 00
 Fax: +41 43 399 78 01
 
 zuerich@youthhostel.ch
+
 [Youth Hostel](www.youthhostel.ch/zuerich)
 
 # Prerequisites
