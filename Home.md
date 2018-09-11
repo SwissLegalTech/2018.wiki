@@ -27,7 +27,7 @@ Therefore please go to 1.1 and follow the instructions there to join the organiz
 
 Once you've decided on a team you can officially set the membership by forming a team as a daughter team under your track of choice. Here is how you do it: 
 
-#Create a Repository for your Team´s code:
+# Create a Repository for your Team´s code:
 
 1.Create a repository under the Swiss Legal Tech Organization and  initialize it with an open source license.
 2.Assign your repository to your team.
